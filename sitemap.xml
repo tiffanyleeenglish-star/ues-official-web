@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 도메인이 확정되면 아래 https://ues-domain.kr 를 실제 도메인으로 바꿔 주세요.
+     함께 바꿀 곳: index.html의 canonical, og:url, og:image, twitter:image, JSON-LD의 url/@id,
+     robots.txt의 Sitemap 줄, llms.txt의 공식 채널 웹사이트. (자세한 목록은 README.md) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://ues-domain.kr/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ues-domain.kr/llms.txt</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

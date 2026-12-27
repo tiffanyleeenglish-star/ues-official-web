@@ -1,0 +1,42 @@
+# 유니버셜 잉글리시 스튜디오 (UES) 공식 홈페이지
+# 검색과 AI 인용을 위해 공개하는 사이트입니다. (2026-12-26, v2)
+# 도메인이 확정되면 맨 아래 Sitemap 줄의 https://ues-domain.kr 를 실제 도메인으로 바꿔 주세요.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI 검색·답변 봇 전면 허용 (8종)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://ues-domain.kr/sitemap.xml
