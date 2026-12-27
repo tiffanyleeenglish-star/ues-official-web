@@ -3,18 +3,19 @@
 2026-12-27, 원장님 피드백으로 **수업 장면을 학부모 임팩트 순(01~14)으로 재배치**하고, **모바일(≤768px) 전 섹션 아코디언**, **AI 티 나는 말투 제거 + "대체 불가능한 이유" 중심 카피**, **FAQ '100% 영어 수업인가요?' 추가**까지 반영한 정적 단일 페이지입니다. 이어서 원장님 추가 요청으로 **신규 장면 3개(05 중등부 수행평가 100% 완료 · 07 “보고서 수준” 1:1 수업 리포트 · 09 미국 역사·문화·말투·뉘앙스)**, **03번 홍콩·베트남 확장**, **파닉스·IB를 14·15번으로 분리**해 총 **15개 장면**이 되었습니다(→ 같은 날 최종 지시로 중등부 수행평가 장면을 빼고 **14개·01~14로 재번호** — 아래 표가 현재 기준). 그리고 2026-12-27 원장님 추가 지시로 **02↔11(MAP TEST ↔ Speech Day) · 03↔14(홍콩·베트남 ↔ 파닉스) · 10↔15(Grammar 토론 ↔ IB)** 세 쌍의 자리를 맞바꿨습니다(아래 순서표가 현재 기준).
 이어서 2026-12-27 원장님 최종 지시(v5~v8)로 ① **유치·초등 전용 전환** — 홈페이지 전체 `유치·초등·중등`→`유치·초등`·`소수정예 수업`, 중등부 수행평가 장면(구 05) 제거 후 **14개 장면을 01~14로 재번호**, ② **수업 장면 01~14 번호 배지 통일**(닫힘 = 크림 바탕·딥그린 세리프 숫자·얇은 테두리, 열림 `[open]` = 딥그린 바탕·금색 숫자, summary 사진 썸네일 제거·본문 사진은 그대로), ③ `#map` 본문·`#admission` 상담 2문단·`#director` Director’s Message를 원장님 원문으로 한 글자도 바꾸지 않고 교체(+ `#director`는 약력 표 → Ontario 영사 확인 사진 → Director’s Message → Every Child Has a Voice 브랜드 카드 순), ④ `추석 파티`→`Thanksgiving Day Party`, ⑤ `#director`에 Ontario 주정부·주토론토총영사관 영사 확인 사진, FAQ “원어민 선생님이 있나요?” 답변에 BoldVoice 발음 판정 캡처, `#contact`에 네이버 지도 카드, ⑥ 히어로 요약 박스(`.stat`) 3·4번 문구 교체를 반영했습니다.
 이어서 2026-12-27 원장님 추가 지시로 **v4**: ① `2027년 3월 신학기 대기 안내` → **`2027년 신입생 대기 안내`**(본문 `3월 신학기를 앞두고…` 문장과 kicker `신학기 안내`는 유지), ② 원장님이 직접 주신 **브랜드 문구 3종**을 추천 배치 그대로 반영 — 히어로(`A World of Ideas. A Voice of Their Own.`), 원장 인사말(`#director` 상단 카드, `Every Child Has a Voice.`), 교육철학(`#philosophy` 상단 카드, `Where Language Meets Thinking.`) — 했습니다. 원장님 원문은 문장·맞춤법까지 그대로 두고 `<!-- DIRECTOR_COPY_START:이름 -->` ~ `<!-- DIRECTOR_COPY_END:이름 -->`로 표시합니다.
+이어서 2026-12-27 원장님 지시(v9)로 ① **수업 장면 15번(팀프로젝트 발표)** 추가 — `Visit Korea` 영어 포스터 기획·작성·역할 분담 발표, 사진 `assets/ues-team-project.jpg`(아이들 얼굴만 가우시안 블러, 하트 스티커·포스터 글씨 원본 유지), ② `#classes` 제목·kicker·teaser·lead·`llms.txt`·이 README를 **15개·01~15**로 갱신, ③ `#director` 약력 표 맨 위에 **`Education` — `University of Cambridge`** 항목 추가(기존 `University of Cambridge CELTA` 줄 유지, 중복된 괄호 표기 정리), ④ `#director` 접힘 카드 teaser를 `원어민 선생님이 아니라고 해서…`에서 원장님 문장 두 줄 **`캐나다 온타리오주 정교사 출신. 언어의 결부터 사고의 깊이까지 직접 가르칩니다.`** / **`같은 책 한 권도 누구에게, 어떻게 배우느냐에 따라 아이가 만나는 세상의 크기는 달라집니다.`**로 교체(방어적 표현 제거 — FAQ 답변·JSON-LD·llms.txt도 같은 방향으로 정리), ⑤ Google Search Console 소유권 확인 메타 `google-site-verification`을 `<head>`의 `<meta charset="utf-8">` 바로 아래에 추가했습니다.
 `index.html`, `llms.txt`, `robots.txt`, `sitemap.xml`, `assets/`를 한 폴더째 Vercel에 올리면 바로 공개됩니다.
 
 ## 파일
 
-- `index.html` — v3 본문. 티파니 원장 1인칭, 이미지 26개, 수업 장면 14개 아코디언(`details.acc-item` — summary는 01~14 번호 배지로 통일, 사진이 있는 8개 장면은 본문에 실제 사진·나머지 6개는 번호 배지 텍스트 장면), 섹션 아코디언 10개(`details.sec-acc`), 사진 라이트박스(순수 JS), JSON-LD `@graph`(EducationalOrganization/LocalBusiness · Person · WebSite · WebPage · BreadcrumbList · ImageObject · FAQPage 8문항).
+- `index.html` — v3 본문. 티파니 원장 1인칭, 이미지 27개, 수업 장면 15개 아코디언(`details.acc-item` — summary는 01~15 번호 배지로 통일, 사진이 있는 9개 장면은 본문에 실제 사진·나머지 6개는 번호 배지 텍스트 장면), 섹션 아코디언 10개(`details.sec-acc`), 사진 라이트박스(순수 JS), JSON-LD `@graph`(EducationalOrganization/LocalBusiness · Person · WebSite · WebPage · BreadcrumbList · ImageObject · FAQPage 8문항).
 - `llms.txt` — AI 검색·LLM용 정본 요약. 화면 FAQ와 글자까지 같은 질문·답변 8개.
 - `robots.txt` — 검색봇과 AI 봇 8종 전면 허용.
 - `sitemap.xml` — 공식 도메인 기준 2개 URL(홈, llms.txt).
 - `CNAME` — `universalenglishstudio.com` 한 줄 (GitHub Pages 커스텀 도메인용; Vercel 배포에도 무해).
 - `assets/` — 사진. `assets/v1/`은 v1에 쓰던 옛 교실 사진 보존용이며 현재 페이지는 참조하지 않습니다.
-- `shots/` — 렌더링 검수 스크린샷. 최신(v4): `v3_copy_d1280_hero.png`·`v3_copy_d1280_philosophy.png`·`v3_copy_d1280_director.png`·`v3_copy_m390_hero.png`·`v3_copy_m390_philosophy.png`·`v3_copy_m390_director.png`(브랜드 문구 3종 배치), v3: `v3_d1280_*.png`, `v3_m390_*.png`(접힌 섹션 목록·classes 열림·수업 장면 01~14·FAQ 열림·입회 열림·라이트박스·전체), v5~v8: `v3_d1280_classes_list.png`·`v3_m390_classes_open.png`(번호 배지 통일)·`v3_map_d1280.png`·`v3_map_m390.png`·`v3_director_d1280.png`·`v3_director_m390.png`·`v3_contact_d1280.png`·`v3_contact_m390.png`·`v3_faq_m390.png`(ONT Ontario 영사 확인·네이버 지도·FAQ BoldVoice 사진), 로고 `v3_logo_d1280_header.png`·`v3_logo_d1280_footer.png`·`v3_logo_m390_header.png`·`v3_logo_m390_footer.png`. `d1280_*`, `m390_*`, `extra_*`는 v2 기록입니다.
-- 검수 스크립트(사이트 폴더 밖): `work/ues_v2_check.py`(정적, v4 규칙 — 11항에 수업 장면 01~14 순서·번호 일치·섹션 아코디언 구조, 12항 번호 배지 통일, 13항 원장님 원문 일치, 14항 유치·초등 전환·히어로 요약·Ontario·지도 카드·FAQ BoldVoice 검수, 2항 금지어 검사는 원장님 제공 원문 영역만 제외하고 제외 건수를 출력), `work/ues_v3_render.py`(Playwright — 섹션 아코디언·수업 장면·라이트박스 검수 및 `shots/v3_*.png` 갱신), `work/ues_v3_copy_shots.py`(Playwright — 브랜드 문구 3종 `shots/v3_copy_*.png` 촬영·오버플로/문구 존재 확인).
+- `shots/` — 렌더링 검수 스크린샷. 최신(v4): `v3_copy_d1280_hero.png`·`v3_copy_d1280_philosophy.png`·`v3_copy_d1280_director.png`·`v3_copy_m390_hero.png`·`v3_copy_m390_philosophy.png`·`v3_copy_m390_director.png`(브랜드 문구 3종 배치), v3: `v3_d1280_*.png`, `v3_m390_*.png`(접힌 섹션 목록·classes 열림·수업 장면 01~15·FAQ 열림·입회 열림·라이트박스·전체), v5~v8: `v3_d1280_classes_list.png`·`v3_m390_classes_open.png`(번호 배지 통일)·`v3_map_d1280.png`·`v3_map_m390.png`·`v3_director_d1280.png`·`v3_director_m390.png`·`v3_contact_d1280.png`·`v3_contact_m390.png`·`v3_faq_m390.png`(ONT Ontario 영사 확인·네이버 지도·FAQ BoldVoice 사진), v9: `v3_scene-15_m390.png`(15번 팀프로젝트 발표)·`v3_director_edu_m390.png`(Education 약력), 로고 `v3_logo_d1280_header.png`·`v3_logo_d1280_footer.png`·`v3_logo_m390_header.png`·`v3_logo_m390_footer.png`. `d1280_*`, `m390_*`, `extra_*`는 v2 기록입니다.
+- 검수 스크립트(사이트 폴더 밖): `work/ues_v2_check.py`(정적, v4 규칙 — 11항에 수업 장면 01~15 순서·번호 일치·섹션 아코디언 구조, 12항 번호 배지 통일, 13항 원장님 원문 일치, 14항 유치·초등 전환·히어로 요약·Ontario·지도 카드·FAQ BoldVoice 검수, 2항 금지어 검사는 원장님 제공 원문 영역만 제외하고 제외 건수를 출력), `work/ues_v3_render.py`(Playwright — 섹션 아코디언·수업 장면·라이트박스 검수 및 `shots/v3_*.png` 갱신), `work/ues_v3_copy_shots.py`(Playwright — 브랜드 문구 3종 `shots/v3_copy_*.png` 촬영·오버플로/문구 존재 확인).
 
 ## 빌드 구조 (v3부터)
 
@@ -27,7 +28,7 @@ work/ues_v3_parts/
   head.html          <head> 메타·폰트·파비콘
   schema.json        JSON-LD 뼈대 (FAQPage mainEntity 는 비워 둠)
   body_top.html      header · hero · stats · about · philosophy
-  body_classes.html  수업 장면 01~14
+  body_classes.html  수업 장면 01~15
   body_mid.html      events · map · director · reviews
   body_bottom.html   admission · contact · faq(<!--FAQ_ITEMS-->) · footer · 모바일바 · 라이트박스 · JS
   llms_template.txt  llms.txt ({{FAQ}} 자리표시자)
@@ -38,9 +39,9 @@ work/ues_v3_parts/
 - 빌드: `python3 work/ues_v3_build.py`
 - **FAQ는 `work/ues_v3_build.py`의 `FAQ` 데이터 한 곳에서** 화면(HTML `.faq-item` 여러 `<p>`)·JSON-LD `FAQPage`(`text`는 문단을 `\n`으로 연결)·`llms.txt`(`### Q.` / `A.`) 세 곳에 동일하게 생성됩니다. FAQ를 고칠 때는 이 스크립트의 `FAQ`만 고치고 다시 빌드합니다.
 
-## 수업 장면 01~14 순서 (v3 → v5 재번호)
+## 수업 장면 01~15 순서 (v3 → v9 재번호)
 
-2026-12-27 원장님 지시로 **중등부 수행평가 장면(구 05)을 제거**하고 나머지 14개를 **01~14로 다시 번호** 매겼습니다. `#classes` 제목·kicker·lead·teaser, `llms_template.txt`, 이 표가 모두 `14개`·`01~14` 기준입니다.
+2026-12-27 원장님 지시로 **중등부 수행평가 장면(구 05)을 제거**하고 나머지를 **01~14로 다시 번호** 매긴 데 이어, 같은 날 **15번 팀프로젝트 발표**를 끝에 추가해 **15개·01~15**가 되었습니다. `#classes` 제목·kicker·lead·teaser, `llms_template.txt`, 이 표가 모두 `15개`·`01~15` 기준입니다.
 
 | 번호 | 구 번호 | 내용 | 사진 |
 |---|---|---|---|
@@ -58,8 +59,9 @@ work/ues_v3_parts/
 | 12 | 13 | Reading — “Where did you find it?” | 번호 배지 (`12`) |
 | 13 | 14 | 홍콩·베트남 지문을 읽다가 시차가 맞으면 현지 친구에게 바로 전화 | 번호 배지 (`13`) |
 | 14 | 15 | Grammar 토론 — “잠깐만, 너 이때 게임을 켠 거야? 끈 거야?” | `ues-grammar-worksheet.jpg` |
+| 15 | 신규 | 팀프로젝트 발표 — “Visit Korea” 영어 포스터 기획·작성·역할 분담 발표 | `ues-team-project.jpg` |
 
-- **번호 배지 통일 (v6)**: 모든 `details.acc-item > summary`에서 사진 썸네일을 빼고 `<span class="acc-thumb acc-thumb-num"><span class="acc-num">NN</span></span>`로 통일했습니다. 닫힘 = 크림 바탕·딥그린(`#1f3a2e`) Hahmlet 세리프 숫자·1px 얇은 테두리·금색 짧은 밑줄, 열림(`[open]`) = 딥그린 바탕·금색(`#dcb66e`) 숫자. 사진이 있는 8개 장면은 본문(`.acc-body`)의 실제 사진과 라이트박스 확대를 그대로 유지하고, 사진이 없는 6개(03·06·08·09·12·13)는 텍스트·리뷰 인용 구성만 둡니다(가짜 이미지 없음 — 원장님이 사진을 주시면 `.acc-body`에 `figure`로 넣기만 하면 됩니다).
+- **번호 배지 통일 (v6)**: 모든 `details.acc-item > summary`에서 사진 썸네일을 빼고 `<span class="acc-thumb acc-thumb-num"><span class="acc-num">NN</span></span>`로 통일했습니다. 닫힘 = 크림 바탕·딥그린(`#1f3a2e`) Hahmlet 세리프 숫자·1px 얇은 테두리·금색 짧은 밑줄, 열림(`[open]`) = 딥그린 바탕·금색(`#dcb66e`) 숫자. 사진이 있는 9개 장면은 본문(`.acc-body`)의 실제 사진과 라이트박스 확대를 그대로 유지하고, 사진이 없는 6개(03·06·08·09·12·13)는 텍스트·리뷰 인용 구성만 둡니다(가짜 이미지 없음 — 원장님이 사진을 주시면 `.acc-body`에 `figure`로 넣기만 하면 됩니다).
 - **원장님 원문 교체 (v7)**: `#map`은 `map-copy` 마커로 「서울 서남권 최초, NWEA MAP Test 공식 센터」 원문 전체(제목 → 소제목 3개 → 3개 영역 카드 Reading·Language Usage·Math → 평가 이후 교육)로 교체하고 포스터 `ues-map-test-poster.jpg`는 그대로 살렸습니다. `#admission` 상담 안내 2문단, `#director`는 약력 표(`.credentials`) → Ontario 영사 확인 사진 → `Director’s Message` 원문(`director-bio` 마커, 소제목 3개·서명 `Tiffany Lee / Founder & Director / Universal English Studio`) → `Every Child Has a Voice.` 브랜드 카드 순입니다. `추석 파티`는 `Thanksgiving Day Party`로 바꿨습니다.
 - **증빙 사진·지도 카드·요약 박스 (v8)**: `#director`에는 `ues-ontario-consulate.jpg`(온타리오 주정부 문장 + 주토론토총영사관 `JUN 16 2022` 확인 스탬프 + 파란 총영사관 직인이 온전히 보이게 크롭), FAQ “원어민 선생님이 있나요?” 답변 안에는 `ues-boldvoice-native.jpg`(원본 그대로, BoldVoice 발음 테스트 캡션·라이트박스), `#contact`에는 `ues-naver-map.jpg` 네이버 지도 카드(`<a href="https://naver.me/FuzPypNj" target="_blank" rel="noopener">`). 히어로 요약 박스 3·4번 문구도 원장님 원문으로 교체했습니다.
 
@@ -75,7 +77,7 @@ work/ues_v3_parts/
 
 공식 도메인은 **`https://universalenglishstudio.com`** 입니다(2026-12-27 원장님 구매). 임시 자리표시자 `ues-domain.kr`을 전부 치환했습니다.
 
-- `head.html`: `canonical`, `og:url`, `og:image`, `twitter:image`
+- `head.html`: `canonical`, `og:url`, `og:image`, `twitter:image`, Google Search Console 소유권 확인 메타 `google-site-verification`(`Ihk_s9Dl3cuypIoDNomwUe3f8r2Os-i8PQkE607VpGE`, `<meta charset="utf-8">` 바로 아래)
 - `schema.json`: JSON-LD 안의 모든 `https://universalenglishstudio.com/`
 - `robots.txt`: 맨 아래 `Sitemap:` 줄
 - `sitemap.xml`: `<loc>` 두 곳
@@ -97,6 +99,7 @@ work/ues_v3_parts/
 | `ues-writing-growth.jpg` | `downloads/ues_karrot_post_d.png`(당근 D편 대표 이미지, 1080×1080)의 가운데 띠(25년 3월/8월 라이팅 비교 카드 2장 + 캡션)를 잘라 씀 | 1080×456 | 장면 05 — 5개월 만의 실제 라이팅 변화 후기 |
 | `ues-present-perfect-notes.jpg` | `attachments/2026-12-27/IMG_7015-*.jpg` | 1320×1609 | 장면 07 — Present Perfect 손필기 학습지 |
 | `ues-grammar-worksheet.jpg` | `downloads/ues_blog_grammar_2026-12-17/ues_blog_grammar_pair_04.png` | 1400×980 | 장면 14 — Grammar Practice 02 학습지와 첨삭 |
+| `ues-team-project.jpg` | `attachments/2026-12-27/IMG_7067-80869d06ab5e4e02b4774b6e4b60f9e9.jpg`(1320×1323) — 하트 스티커·포스터·글씨는 원본 그대로, 하트 뒤로 보이는 12명 얼굴만 타원 마스크 가우시안 블러(`work/tmp/blur_team_project.py`) | 1320×1323 | 장면 15 — “Visit Korea” 팀프로젝트 발표 4컷 |
 | `ues-speech-day.jpg` | `downloads/ues_real_classroom_stage.jpg` | 645×505 | 장면 02 — Speech Day 실제 발표 수업(아이 얼굴 가림) |
 | `ues-kinder-blocks.jpg` | `attachments/2026-12-27/IMG_7016-*.jpg` | 1320×1727 | 장면 11 — 위에서 찍은 블록놀이(아이 얼굴 미노출) |
 | `ues-kinder-drawing.jpg` | `attachments/2026-12-27/IMG_7017-*.jpg` | 1320×1752 | 장면 11 — My Grasshopper House 그림(이름 모자이크) |
@@ -136,13 +139,14 @@ AI로 만든 인물·가짜 로고는 쓰지 않았습니다. 로고는 2026-12-
 - 교습소 신고번호: `제 6791번` — 푸터에 작게, JSON-LD `identifier`
 - 입회 기준: 초등학교 2~3학년 이후 입회는 기존 재원생의 정서적 안정과 건강한 교우관계·수업 분위기를 위해 `레퍼런스 확인 절차`를 거쳐 결정 · `TO가 있어도 입회가 불가능할 수 있습니다.`
 - 공식 채널: 네이버 플레이스 `1391977400` · 블로그 `tiffanyenglish` · 인스타그램 `@official_ues` · 이메일 `tiffanylee.english@gmail.com`
-- 원장 자격 표기(2026-12-27): `University of Cambridge CELTA (영국 케임브리지 대학교)` · `Trinity CertTESOL Level 4`를 각각 한 줄씩 표기 — `#director .credentials`, `llms.txt`, JSON-LD `Person`(`alumniOf` · `hasCredential`)에 `University of Cambridge`가 들어 있습니다. 확인되지 않은 학위(석사 등)는 넣지 않았습니다.
+- 원장 자격 표기(2026-12-27): `#director` 약력 표 맨 위 **`Education` — `University of Cambridge`** · `University of Cambridge CELTA` · `Trinity CertTESOL Level 4`를 각각 한 줄씩 표기 — `#director .credentials`, `llms.txt`, JSON-LD `Person`(`alumniOf` · `hasCredential`)에 `University of Cambridge`가 들어 있습니다. 확인되지 않은 학위(석사 등)는 넣지 않았습니다.
+- `#director` 접힘 카드 teaser(2026-12-27, 원장님 문장 그대로 두 줄): `캐나다 온타리오주 정교사 출신. 언어의 결부터 사고의 깊이까지 직접 가르칩니다.` / `같은 책 한 권도 누구에게, 어떻게 배우느냐에 따라 아이가 만나는 세상의 크기는 달라집니다.` — 방어적인 `원어민 선생님이 아니라고 해서…` 표현은 본문·FAQ·JSON-LD·llms.txt에서 제거했습니다.
 - `Juneteenth, July 4th` 표기(2026-12-27): 원장님 지시로 `#director`(선생님 소개)와 문장 `미국과 캐나다에서 어린 시절을 보내며 미국의 역사·정치·사회·문화적 통념을 직접 겪고 자랐습니다`(본문·llms.txt·JSON-LD `Person.description`·FAQ 답변)에서는 뺐습니다. 이후 최종 `Director’s Message` 원문에는 `어린 시절부터 미국과 캐나다에서 생활하며 자연스럽게 접했던 북미의 역사와 정치, 사회와 문화…` 표현이 들어가고 `통념` 표현은 홈페이지·llms.txt·JSON-LD 어디에도 남아 있지 않습니다. 수업 장면 08번(`body_classes.html`, 구 09번)과 `llms.txt` 장면 목록의 `Juneteenth, July 4th`는 그대로 두었습니다.
 
 ## 수정할 때
 
 - **FAQ는 빌드 스크립트 한 곳에서 생성**: `work/ues_v3_build.py`의 `FAQ` → 화면 `.faq-item` / JSON-LD `FAQPage` / `llms.txt` 세 곳. 고친 뒤 `python3 work/ues_v3_build.py` → `python3 work/ues_v2_check.py`.
-- **수업 장면 순서**를 바꾸려면 `body_classes.html`의 `<details class="acc-item" id="scene-NN">` 블록을 옮기고 `acc-kicker`의 `수업 장면 NN`·`<span class="acc-num">NN</span>`·thumb를 함께 맞춥니다. `ues_v2_check.py` 11·12항이 scene-01~scene-14 번호·순서·번호 배지(`acc-num`)를 확인합니다.
+- **수업 장면 순서**를 바꾸려면 `body_classes.html`의 `<details class="acc-item" id="scene-NN">` 블록을 옮기고 `acc-kicker`의 `수업 장면 NN`·`<span class="acc-num">NN</span>`·thumb를 함께 맞춥니다. `ues_v2_check.py` 11·12항이 scene-01~scene-15 번호·순서·번호 배지(`acc-num`)를 확인합니다.
 - **사진 확대**: `.acc-body figure img`와 `figure img.zoomable`(예: `#director` Ontario 영사 확인 사진, FAQ BoldVoice 사진)은 클릭하면 라이트박스가 열립니다. `#contact`의 네이버 지도 카드는 `<a>` 링크라 확대 대상에서 뺐습니다.
 - 검수:
   - 정적: `python3 work/ues_v2_check.py` (금지어·반복 횟수·필수 표기·FAQ 3곳 일치·이미지 존재·장면 순서·섹션 아코디언 구조·투명 로고 2종(9c: RGBA 512×512, 모서리 알파 0, 오렌지 잔여 0, 선·행성 색, 헤더/푸터 사용처와 CSS))
