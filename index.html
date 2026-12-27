@@ -728,16 +728,15 @@
     .acc-events .eg-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   }
 
-  /* ===== v16: #events 독서왕 수상 — 사진 없이 텍스트만 있는 아코디언 카드 ===== */
-  #event-reading-king > summary { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "text more"; }
-  #event-reading-king > .acc-body { padding-left: 0; }
+  /* ===== v17: #events 독서왕 수상 — 본문 2문장 + 다른 영상 탭 3개와 같은 9:16 영상 카드 ===== */
   .reading-award-copy { max-width: 720px; }
   .reading-award-copy p { font-size: 16.5px; line-height: 1.85; color: var(--ink-2); margin: 0 0 10px; }
   .reading-award-copy p:last-child { margin-bottom: 0; }
+  .reading-award-copy + .event-video-figure { margin-top: 28px; }
 
   @media (max-width: 640px) {
-    #event-reading-king > summary { grid-template-columns: minmax(0, 1fr); grid-template-areas: "text" "more"; }
     .reading-award-copy p { font-size: 15.5px; line-height: 1.82; }
+    .reading-award-copy + .event-video-figure { margin-top: 22px; }
   }
 
   /* ===== v12: 아코디언 탭을 열 때 제목이 상단 고정 헤더 바로 아래에 오도록 스크롤 보정 ===== */
@@ -1926,6 +1925,7 @@
             </details>
             <details class="acc-item acc-events" id="event-reading-king">
               <summary>
+                <span class="acc-thumb"><img src="assets/ues-reading-king-poster.jpg" width="1080" height="1920" loading="lazy" alt="UES x 참빛 북클럽 독서왕 수상 영상 포스터 미리보기"></span>
                 <span class="acc-text">
                   <span class="acc-kicker">Reading Award</span>
                   <h3 class="acc-title">UES x 참빛 북클럽 독서왕 수상</h3>
@@ -1938,6 +1938,12 @@
                   <p>참빛 북클럽 영어 도서관 프로그램에서 꾸준히 책을 읽으며 노력한 친구들에게 독서왕 상장과 선물을 전합니다.</p>
                   <p>한 권의 책을 끝까지 읽어 낸 경험이 아이에게 오래 남는 자신감이 되기를 바랍니다.</p>
                 </div>
+                <figure class="event-video-figure">
+                  <video controls playsinline preload="metadata" poster="assets/ues-reading-king-poster.jpg" width="1080" height="1920" aria-label="UES x 참빛 북클럽 독서왕 수상 영상">
+                    <source src="assets/ues-reading-king.mp4" type="video/mp4">
+                  </video>
+                  <figcaption>UES x 참빛 북클럽 독서왕 수상</figcaption>
+                </figure>
               </div>
             </details>
           </div>
