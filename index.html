@@ -708,6 +708,16 @@
     .director-credentials li.cred-cic { gap: 4px 8px; }
     .partner-badge { font-size: 11px; padding: 2px 9px 2px 7px; }
   }
+
+  /* ===== v11: #events May Day Party 세로 영상 카드 (9:16) ===== */
+  .event-video-figure { width: 100%; max-width: 360px; margin: 0 auto 30px; }
+  .event-video-figure video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 18px; border: 1px solid var(--line); background: var(--green); object-fit: cover; }
+  .event-video-figure figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); line-height: 1.6; text-align: center; }
+
+  @media (max-width: 640px) {
+    .event-video-figure { max-width: 300px; margin-bottom: 26px; }
+    .event-video-figure figcaption { font-size: 12.5px; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -1735,12 +1745,19 @@
           <p class="lead">어린이날 파티, Thanksgiving Day Party, 크리스마스 파티, 아이들 생일 파티, Spirit Day, Market Day까지, 일 년 내내 영어로 웃고 즐기는 날이 많습니다. 책상 밖에서 친구들과 영어로 사고팔고 축하하다 보면, 영어가 공부가 아니라 일상이 됩니다.</p>
           <ul class="event-chips">
             <li>어린이날 파티</li>
+            <li>May Day Party</li>
             <li>Thanksgiving Day Party</li>
             <li>크리스마스 파티</li>
             <li>생일 파티</li>
             <li>Spirit Day</li>
             <li>Market Day</li>
           </ul>
+          <figure class="event-video-figure">
+            <video controls playsinline preload="metadata" poster="assets/ues-may-day-party-poster.jpg" width="1080" height="1920" aria-label="UES May Day Party 영상">
+              <source src="assets/ues-may-day-party.mp4" type="video/mp4">
+            </video>
+            <figcaption>May Day Party</figcaption>
+          </figure>
           <div class="acc-list acc-list-events">
             <details class="acc-item acc-events" id="event-photos">
               <summary>
@@ -1862,7 +1879,6 @@
               <li class="cred-edu"><strong class="cred-edu-label">Education</strong> University of Cambridge</li>
               <li>미국·캐나다 만 7세 조기유학 ~ 대학 졸업</li>
               <li class="cred-cic"><span class="cred-cic-text">캐나다 최대 보딩스쿨 C.I.C 졸업</span> <span class="partner-badge"><span class="pb-star" aria-hidden="true">★</span> UES와 파트너쉽</span></li>
-              <li>University of Cambridge CELTA</li>
               <li>Trinity CertTESOL Level 4</li>
               <li>영국 주 정부 인증 153개국 국제 영어교사</li>
               <li>캐나다 온타리오 주 초등 정교사</li>
