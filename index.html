@@ -718,6 +718,10 @@
     .event-video-figure { max-width: 300px; margin-bottom: 26px; }
     .event-video-figure figcaption { font-size: 12.5px; }
   }
+
+  /* ===== v12: 아코디언 탭을 열 때 제목이 상단 고정 헤더 바로 아래에 오도록 스크롤 보정 ===== */
+  /* --head-h 는 JS 가 <header> 실측 높이로 채운다 (미실행 시 64px 기본값) */
+  details.sec-acc, details.acc-item, details.acc-item > summary { scroll-margin-top: calc(var(--head-h, 64px) + 10px); }
 </style>
 <script type="application/ld+json">
 {
@@ -2160,12 +2164,66 @@
     var mq = window.matchMedia('(max-width: 768px)');
     function isMobile() { return mq.matches; }
 
+    // ---- 상단 고정 헤더 실측 높이 (스크롤 보정용, 하드코딩하지 않음) ----
+    function headHeight() {
+      var head = document.querySelector('header');
+      var h = head ? head.getBoundingClientRect().height : 0;
+      return h > 0 ? h : 64;
+    }
+    function syncHeadVar() {
+      document.documentElement.style.setProperty('--head-h', headHeight() + 'px');
+    }
+    syncHeadVar();
+    window.addEventListener('resize', syncHeadVar);
+    window.addEventListener('orientationchange', syncHeadVar);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncHeadVar);
+
+    // ---- 아코디언 탭을 '사용자가 클릭해서' 열 때만: 방금 연 탭의 제목(summary)이
+    //      상단 고정 헤더 바로 아래(헤더 높이 + 10px)에 오도록 스크롤 위치를 보정 ----
+    //      (초기 로드·모드 전환·앵커 이동 같은 자동 열기는 userOpened 가 없어 스크롤하지 않음)
+    var userOpened = null;
+    var userOpenedTimer = 0;
+    var scrollRaf1 = 0, scrollRaf2 = 0;
+
+    document.addEventListener('click', function (e) {
+      var s = e.target && e.target.closest ? e.target.closest('summary') : null;
+      if (!s) return;
+      var d = s.closest('details');
+      if (!d || !(d.classList.contains('sec-acc') || d.classList.contains('acc-item'))) return;
+      userOpened = d;
+      clearTimeout(userOpenedTimer);
+      userOpenedTimer = setTimeout(function () { userOpened = null; }, 600);
+    }, true);
+
+    function scrollToOpenedTitle(d) {
+      if (scrollRaf1) cancelAnimationFrame(scrollRaf1);
+      if (scrollRaf2) cancelAnimationFrame(scrollRaf2);
+      var raf = window.requestAnimationFrame || function (fn) { return setTimeout(fn, 16); };
+      scrollRaf1 = raf(function () {
+        scrollRaf2 = raf(function () {
+          scrollRaf1 = scrollRaf2 = 0;
+          if (!d || !d.open) return;
+          var sum = d.querySelector(':scope > summary') || d.querySelector('summary');
+          if (!sum) return;
+          var y = sum.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - headHeight() - 10;
+          var maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          if (y < 0) y = 0;
+          if (y > maxY) y = maxY;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        });
+      });
+    }
+
     // ---- 수업 장면 · 이벤트 사진 아코디언 (한 번에 하나씩) ----
     var items = Array.prototype.slice.call(document.querySelectorAll('details.acc-item'));
     items.forEach(function (d) {
       d.addEventListener('toggle', function () {
-        if (!d.open) return;
+        if (!d.open) { if (userOpened === d) userOpened = null; return; }
         items.forEach(function (other) { if (other !== d && other.open) other.open = false; });
+        if (userOpened === d) {
+          userOpened = null;
+          scrollToOpenedTitle(d);
+        }
       });
     });
 
@@ -2214,7 +2272,12 @@
         if (!isMobile()) { e.preventDefault(); }
       });
       d.addEventListener('toggle', function () {
-        if (d.open && isMobile()) openSecOnly(d);
+        if (!d.open) { if (userOpened === d) userOpened = null; return; }
+        if (isMobile()) openSecOnly(d);
+        if (userOpened === d) {
+          userOpened = null;
+          scrollToOpenedTitle(d);
+        }
       });
     });
 
