@@ -728,6 +728,18 @@
     .acc-events .eg-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   }
 
+  /* ===== v16: #events 독서왕 수상 — 사진 없이 텍스트만 있는 아코디언 카드 ===== */
+  #event-reading-king > summary { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "text more"; }
+  #event-reading-king > .acc-body { padding-left: 0; }
+  .reading-award-copy { max-width: 720px; }
+  .reading-award-copy p { font-size: 16.5px; line-height: 1.85; color: var(--ink-2); margin: 0 0 10px; }
+  .reading-award-copy p:last-child { margin-bottom: 0; }
+
+  @media (max-width: 640px) {
+    #event-reading-king > summary { grid-template-columns: minmax(0, 1fr); grid-template-areas: "text" "more"; }
+    .reading-award-copy p { font-size: 15.5px; line-height: 1.82; }
+  }
+
   /* ===== v12: 아코디언 탭을 열 때 제목이 상단 고정 헤더 바로 아래에 오도록 스크롤 보정 ===== */
   /* --head-h 는 JS 가 <header> 실측 높이로 채운다 (미실행 시 64px 기본값) */
   details.sec-acc, details.acc-item, details.acc-item > summary { scroll-margin-top: calc(var(--head-h, 64px) + 10px); }
@@ -1910,6 +1922,22 @@
                   </video>
                   <figcaption>Christmas Party 2026 · 강서구 UES</figcaption>
                 </figure>
+              </div>
+            </details>
+            <details class="acc-item acc-events" id="event-reading-king">
+              <summary>
+                <span class="acc-text">
+                  <span class="acc-kicker">Reading Award</span>
+                  <h3 class="acc-title">UES x 참빛 북클럽 독서왕 수상</h3>
+                  <span class="acc-sum">열심히 노력한 친구들은 상장과 선물을 받아요.</span>
+                </span>
+                <span class="acc-more"><span class="acc-more-open">+ 열어보기</span><span class="acc-more-close">− 접기</span></span>
+              </summary>
+              <div class="acc-body">
+                <div class="reading-award-copy">
+                  <p>참빛 북클럽 영어 도서관 프로그램에서 꾸준히 책을 읽으며 노력한 친구들에게 독서왕 상장과 선물을 전합니다.</p>
+                  <p>한 권의 책을 끝까지 읽어 낸 경험이 아이에게 오래 남는 자신감이 되기를 바랍니다.</p>
+                </div>
               </div>
             </details>
           </div>
