@@ -10,7 +10,8 @@
 - `index.html` — v3 본문. 티파니 원장 1인칭, 이미지 26개, 수업 장면 14개 아코디언(`details.acc-item` — summary는 01~14 번호 배지로 통일, 사진이 있는 8개 장면은 본문에 실제 사진·나머지 6개는 번호 배지 텍스트 장면), 섹션 아코디언 10개(`details.sec-acc`), 사진 라이트박스(순수 JS), JSON-LD `@graph`(EducationalOrganization/LocalBusiness · Person · WebSite · WebPage · BreadcrumbList · ImageObject · FAQPage 8문항).
 - `llms.txt` — AI 검색·LLM용 정본 요약. 화면 FAQ와 글자까지 같은 질문·답변 8개.
 - `robots.txt` — 검색봇과 AI 봇 8종 전면 허용.
-- `sitemap.xml` — 임시 도메인 기준 2개 URL(홈, llms.txt).
+- `sitemap.xml` — 공식 도메인 기준 2개 URL(홈, llms.txt).
+- `CNAME` — `universalenglishstudio.com` 한 줄 (GitHub Pages 커스텀 도메인용; Vercel 배포에도 무해).
 - `assets/` — 사진. `assets/v1/`은 v1에 쓰던 옛 교실 사진 보존용이며 현재 페이지는 참조하지 않습니다.
 - `shots/` — 렌더링 검수 스크린샷. 최신(v4): `v3_copy_d1280_hero.png`·`v3_copy_d1280_philosophy.png`·`v3_copy_d1280_director.png`·`v3_copy_m390_hero.png`·`v3_copy_m390_philosophy.png`·`v3_copy_m390_director.png`(브랜드 문구 3종 배치), v3: `v3_d1280_*.png`, `v3_m390_*.png`(접힌 섹션 목록·classes 열림·수업 장면 01~14·FAQ 열림·입회 열림·라이트박스·전체), v5~v8: `v3_d1280_classes_list.png`·`v3_m390_classes_open.png`(번호 배지 통일)·`v3_map_d1280.png`·`v3_map_m390.png`·`v3_director_d1280.png`·`v3_director_m390.png`·`v3_contact_d1280.png`·`v3_contact_m390.png`·`v3_faq_m390.png`(ONT Ontario 영사 확인·네이버 지도·FAQ BoldVoice 사진), 로고 `v3_logo_d1280_header.png`·`v3_logo_d1280_footer.png`·`v3_logo_m390_header.png`·`v3_logo_m390_footer.png`. `d1280_*`, `m390_*`, `extra_*`는 v2 기록입니다.
 - 검수 스크립트(사이트 폴더 밖): `work/ues_v2_check.py`(정적, v4 규칙 — 11항에 수업 장면 01~14 순서·번호 일치·섹션 아코디언 구조, 12항 번호 배지 통일, 13항 원장님 원문 일치, 14항 유치·초등 전환·히어로 요약·Ontario·지도 카드·FAQ BoldVoice 검수, 2항 금지어 검사는 원장님 제공 원문 영역만 제외하고 제외 건수를 출력), `work/ues_v3_render.py`(Playwright — 섹션 아코디언·수업 장면·라이트박스 검수 및 `shots/v3_*.png` 갱신), `work/ues_v3_copy_shots.py`(Playwright — 브랜드 문구 3종 `shots/v3_copy_*.png` 촬영·오버플로/문구 존재 확인).
@@ -70,17 +71,18 @@ work/ues_v3_parts/
 - 히어로(핵심 훅 + CTA 2개)와 통계 밴드는 아코디언 밖이라 늘 보이고, 모바일에서는 히어로 순서가 `head → body(CTA) → 사진`이라 첫 화면에 CTA가 보입니다. 하단 고정 상담 바(`.mobile-bar`)도 그대로입니다.
 - 수업 장면 아코디언(`details.acc-item`)은 데스크톱·모바일 모두 한 번에 하나씩 열립니다.
 
-## 도메인 자리표시자 (교체 필요)
+## 공식 도메인 (2026-12-27 반영)
 
-지금은 임시 자리표시자 **`https://ues-domain.kr`** 이 들어 있습니다. 도메인이 정해지면 `work/ues_v3_parts/` 조각에서 바꾸고 다시 빌드합니다.
+공식 도메인은 **`https://universalenglishstudio.com`** 입니다(2026-12-27 원장님 구매). 임시 자리표시자 `ues-domain.kr`을 전부 치환했습니다.
 
 - `head.html`: `canonical`, `og:url`, `og:image`, `twitter:image`
-- `schema.json`: JSON-LD 안의 모든 `https://ues-domain.kr/`
+- `schema.json`: JSON-LD 안의 모든 `https://universalenglishstudio.com/`
 - `robots.txt`: 맨 아래 `Sitemap:` 줄
-- `sitemap.xml`: `<loc>` 두 곳과 주석
+- `sitemap.xml`: `<loc>` 두 곳
 - `llms_template.txt`: `## 공식 채널`의 웹사이트 주소
+- `CNAME`: `universalenglishstudio.com` 한 줄 (GitHub Pages 커스텀 도메인용; Vercel 배포에도 무해)
 
-빠뜨린 곳이 없는지 `grep -rn "ues-domain.kr" work/ues_v3_parts/ work/ues-official-web/robots.txt work/ues-official-web/sitemap.xml work/ues-official-web/index.html work/ues-official-web/llms.txt`로 확인합니다.
+치환이 빠진 곳이 없는지 `grep -rn "ues-domain.kr" work/ues_v3_parts/ work/ues-official-web/robots.txt work/ues-official-web/sitemap.xml work/ues-official-web/index.html work/ues-official-web/llms.txt`로 확인합니다(0건이어야 함). 도메인을 또 바꿀 때는 위 파일들을 바꾸고 `python3 work/ues_v3_build.py`로 다시 빌드합니다.
 
 ## 사진 목록 (`assets/`)
 

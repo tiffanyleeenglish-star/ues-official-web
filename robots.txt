@@ -1,6 +1,6 @@
 # 유니버셜 잉글리시 스튜디오 (UES) 공식 홈페이지
 # 검색과 AI 인용을 위해 공개하는 사이트입니다. (2026-12-26, v2)
-# 도메인이 확정되면 맨 아래 Sitemap 줄의 https://ues-domain.kr 를 실제 도메인으로 바꿔 주세요.
+# 공식 도메인: https://universalenglishstudio.com (2026-12-27 반영)
 
 User-agent: *
 Allow: /
@@ -39,4 +39,4 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-Sitemap: https://ues-domain.kr/sitemap.xml
+Sitemap: https://universalenglishstudio.com/sitemap.xml
