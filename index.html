@@ -689,6 +689,25 @@
     .nmc-label { font-size: 15.5px; }
     .nmc-desc { font-size: 12.5px; flex-basis: 100%; }
   }
+
+  /* ===== v10: #director C.I.C 졸업 — ★ UES와 파트너쉽 배지 ===== */
+  .director-credentials li.cred-cic { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .cred-cic .cred-cic-text { min-width: 0; }
+  .partner-badge {
+    display: inline-flex; align-items: center; gap: 4px; flex: none;
+    padding: 2px 10px 2px 8px; border-radius: 999px;
+    border: 1px solid rgba(181, 138, 69, 0.52);
+    background: linear-gradient(180deg, #fffdf6 0%, #faf2de 100%);
+    color: var(--green); font-family: var(--sans);
+    font-size: 11.5px; font-weight: 700; line-height: 1.55; letter-spacing: 0.01em; white-space: nowrap;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 2px 6px -4px rgba(181, 138, 69, 0.55);
+  }
+  .partner-badge .pb-star { color: #eab308; font-size: 11px; line-height: 1; text-shadow: 0 0 1px rgba(154, 112, 30, 0.6); }
+
+  @media (max-width: 640px) {
+    .director-credentials li.cred-cic { gap: 4px 8px; }
+    .partner-badge { font-size: 11px; padding: 2px 9px 2px 7px; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -1842,7 +1861,7 @@
             <ul>
               <li class="cred-edu"><strong class="cred-edu-label">Education</strong> University of Cambridge</li>
               <li>미국·캐나다 만 7세 조기유학 ~ 대학 졸업</li>
-              <li>캐나다 최대 보딩스쿨 C.I.C 졸업</li>
+              <li class="cred-cic"><span class="cred-cic-text">캐나다 최대 보딩스쿨 C.I.C 졸업</span> <span class="partner-badge"><span class="pb-star" aria-hidden="true">★</span> UES와 파트너쉽</span></li>
               <li>University of Cambridge CELTA</li>
               <li>Trinity CertTESOL Level 4</li>
               <li>영국 주 정부 인증 153개국 국제 영어교사</li>
