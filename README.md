@@ -41,7 +41,7 @@ work/ues_v3_parts/
 
 ## 수업 장면 01~15 순서 (v3 → v9 재번호)
 
-2026-12-27 원장님 지시로 **중등부 수행평가 장면(구 05)을 제거**하고 나머지를 **01~14로 다시 번호** 매긴 데 이어, 같은 날 **15번 팀프로젝트 발표**를 끝에 추가해 **15개·01~15**가 되었습니다. `#classes` 제목·kicker·lead·teaser, `llms_template.txt`, 이 표가 모두 `15개`·`01~15` 기준입니다.
+2026-12-27 원장님 지시로 **중등부 수행평가 장면(구 05)을 제거**하고 나머지를 **01~14로 다시 번호** 매긴 데 이어, 같은 날 **15번 팀프로젝트 발표**를 끝에 추가해 **15개·01~15**가 되었습니다. `#classes` 제목·kicker·lead·teaser, `llms_template.txt`, 이 표가 모두 `15개`·`01~15` 기준입니다. 이어서 같은 날 원장님 지시로 **09↔11, 10↔15 자리를 맞바꿔**(09 유치부 메뚜기 집 · 10 팀프로젝트 발표 · 11 IB 커리큘럼 · 15 공식 MAP TEST 센터) 최종 순서를 아래 표로 확정했습니다.
 
 | 번호 | 구 번호 | 내용 | 사진 |
 |---|---|---|---|
@@ -53,13 +53,13 @@ work/ues_v3_parts/
 | 06 | 07 | “보고서 수준” 1:1 수업 리포트 — 집에서 수업이 다 보이는 이유 (네이버 플레이스 “보고서 수준” 리뷰 인용) | 번호 배지 (`06`) |
 | 07 | 08 | Present Perfect 빼곡한 손필기 | `ues-present-perfect-notes.jpg` |
 | 08 | 09 | 미국 역사·문화·말투·뉘앙스 — Juneteenth·July 4th, childish vs childlike | 번호 배지 (`08`) |
-| 09 | 10 | IB 커리큘럼 — 질문하고 탐구하며 생각을 영어로 확장 | 번호 배지 (`09`) |
-| 10 | 11 | 서울 서남권 최초 공식 NWEA MAP TEST 센터 — 채드윅·제주 등 인가 국제학교 입학 서류용 공식 MAP 성적표 | `ues-map-test-poster.jpg` |
-| 11 | 12 | 유치부 메뚜기 집 3단계 (블록 → 그림 → 라이팅) | `ues-kinder-blocks/drawing/writing.jpg` |
+| 09 | 12 | 유치부 메뚜기 집 3단계 (블록 → 그림 → 라이팅) | `ues-kinder-blocks/drawing/writing.jpg` |
+| 10 | 신규 | 팀프로젝트 발표 — “Visit Korea” 영어 포스터 기획·작성·역할 분담 발표 | `ues-team-project.jpg` |
+| 11 | 10 | IB 커리큘럼 — 질문하고 탐구하며 생각을 영어로 확장 | 번호 배지 (`11`) |
 | 12 | 13 | Reading — “Where did you find it?” | 번호 배지 (`12`) |
-| 13 | 14 | 홍콩·베트남 지문을 읽다가 시차가 맞으면 현지 친구에게 바로 전화 | 번호 배지 (`13`) |
+| 13 | 14 | 다른 나라와 관련된 지문을 읽다가 시차가 맞으면 현지 친구에게 바로 전화 | 번호 배지 (`13`) |
 | 14 | 15 | Grammar 토론 — “잠깐만, 너 이때 게임을 켠 거야? 끈 거야?” | `ues-grammar-worksheet.jpg` |
-| 15 | 신규 | 팀프로젝트 발표 — “Visit Korea” 영어 포스터 기획·작성·역할 분담 발표 | `ues-team-project.jpg` |
+| 15 | 11 | 서울 서남권 최초 공식 NWEA MAP TEST 센터 — 채드윅·제주 등 인가 국제학교 입학 서류용 공식 MAP 성적표 | `ues-map-test-poster.jpg` |
 
 - **번호 배지 통일 (v6)**: 모든 `details.acc-item > summary`에서 사진 썸네일을 빼고 `<span class="acc-thumb acc-thumb-num"><span class="acc-num">NN</span></span>`로 통일했습니다. 닫힘 = 크림 바탕·딥그린(`#1f3a2e`) Hahmlet 세리프 숫자·1px 얇은 테두리·금색 짧은 밑줄, 열림(`[open]`) = 딥그린 바탕·금색(`#dcb66e`) 숫자. 사진이 있는 9개 장면은 본문(`.acc-body`)의 실제 사진과 라이트박스 확대를 그대로 유지하고, 사진이 없는 6개(03·06·08·09·12·13)는 텍스트·리뷰 인용 구성만 둡니다(가짜 이미지 없음 — 원장님이 사진을 주시면 `.acc-body`에 `figure`로 넣기만 하면 됩니다).
 - **원장님 원문 교체 (v7)**: `#map`은 `map-copy` 마커로 「서울 서남권 최초, NWEA MAP Test 공식 센터」 원문 전체(제목 → 소제목 3개 → 3개 영역 카드 Reading·Language Usage·Math → 평가 이후 교육)로 교체하고 포스터 `ues-map-test-poster.jpg`는 그대로 살렸습니다. `#admission` 상담 안내 2문단, `#director`는 약력 표(`.credentials`) → Ontario 영사 확인 사진 → `Director’s Message` 원문(`director-bio` 마커, 소제목 3개·서명 `Tiffany Lee / Founder & Director / Universal English Studio`) → `Every Child Has a Voice.` 브랜드 카드 순입니다. `추석 파티`는 `Thanksgiving Day Party`로 바꿨습니다.
