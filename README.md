@@ -5,6 +5,7 @@
 이어서 2026-12-27 원장님 추가 지시로 **v4**: ① `2027년 3월 신학기 대기 안내` → **`2027년 신입생 대기 안내`**(본문 `3월 신학기를 앞두고…` 문장과 kicker `신학기 안내`는 유지), ② 원장님이 직접 주신 **브랜드 문구 3종**을 추천 배치 그대로 반영 — 히어로(`A World of Ideas. A Voice of Their Own.`), 원장 인사말(`#director` 상단 카드, `Every Child Has a Voice.`), 교육철학(`#philosophy` 상단 카드, `Where Language Meets Thinking.`) — 했습니다. 원장님 원문은 문장·맞춤법까지 그대로 두고 `<!-- DIRECTOR_COPY_START:이름 -->` ~ `<!-- DIRECTOR_COPY_END:이름 -->`로 표시합니다.
 이어서 2026-12-27 원장님 지시(v9)로 ① **수업 장면 15번(팀프로젝트 발표)** 추가 — `Visit Korea` 영어 포스터 기획·작성·역할 분담 발표, 사진 `assets/ues-team-project.jpg`(아이들 얼굴만 가우시안 블러, 하트 스티커·포스터 글씨 원본 유지), ② `#classes` 제목·kicker·teaser·lead·`llms.txt`·이 README를 **15개·01~15**로 갱신, ③ `#director` 약력 표 맨 위에 **`Education` — `University of Cambridge`** 항목 추가(기존 `University of Cambridge CELTA` 줄 유지, 중복된 괄호 표기 정리), ④ `#director` 접힘 카드 teaser를 `원어민 선생님이 아니라고 해서…`에서 원장님 문장 두 줄 **`캐나다 온타리오주 정교사 출신. 언어의 결부터 사고의 깊이까지 직접 가르칩니다.`** / **`같은 책 한 권도 누구에게, 어떻게 배우느냐에 따라 아이가 만나는 세상의 크기는 달라집니다.`**로 교체(방어적 표현 제거 — FAQ 답변·JSON-LD·llms.txt도 같은 방향으로 정리), ⑤ Google Search Console 소유권 확인 메타 `google-site-verification`을 `<head>`의 `<meta charset="utf-8">` 바로 아래에 추가했습니다.
 이어서 2026-12-27 원장님 지시로 **v11**: ① `#events`에 승인하신 **`May Day Party` 영상** 추가 — 이벤트 칩과 `llms.txt` 이벤트 목록에 `May Day Party`를 더하고, 이벤트 미디어 영역에 `<figure class="event-video-figure">`(9:16 세로, 데스크톱 최대 360px·모바일 최대 300px 중앙 정렬, `controls playsinline preload="metadata"`, `poster="assets/ues-may-day-party-poster.jpg"`, 캡션 `May Day Party`)로 `assets/ues-may-day-party.mp4`(1080×1920 · 41.7초 · H.264 yuv420p · `+faststart` · 7.90MB)를 넣었습니다. ② `#director` 약력 표와 `llms.txt`에서 `Education` — `University of Cambridge` 줄과 겹치던 `University of Cambridge CELTA` 줄을 삭제했습니다(JSON-LD `Person`의 `hasCredential`·`description`은 그대로). ③ `#reviews` 섹션 제목을 `어머님들이 남겨주신 말` → **`UES 학부모님 후기`**로 교체했습니다.
+이어서 2026-12-27 원장님 지시로 **v12**: 수업 장면 **14번(Grammar 토론)** 제목을 `“잠깐만, 너 이때 게임을 켠 거야? 끈 거야?”` → **`문법도 외우지 않고, 함께 토론하며 배웁니다`**로 바꾸고, 기존 제목이던 대사를 본문(`.acc-body`)의 인용구(`<p class="pull">“잠깐만, 너 이때 게임을 켠 거야? 끈 거야?”</p>`)로 내렸습니다(본문 문단 안에 있던 같은 대사는 빼서 한 번만). `llms.txt` 14번 설명과 이 표도 새 제목으로 맞췄습니다.
 `index.html`, `llms.txt`, `robots.txt`, `sitemap.xml`, `assets/`를 한 폴더째 Vercel에 올리면 바로 공개됩니다.
 
 ## 파일
@@ -59,7 +60,7 @@ work/ues_v3_parts/
 | 11 | 10 | IB 커리큘럼 — 질문하고 탐구하며 생각을 영어로 확장 | 번호 배지 (`11`) |
 | 12 | 13 | Reading — “Where did you find it?” | 번호 배지 (`12`) |
 | 13 | 14 | 다른 나라와 관련된 지문을 읽다가 시차가 맞으면 현지 친구에게 바로 전화 | 번호 배지 (`13`) |
-| 14 | 15 | Grammar 토론 — “잠깐만, 너 이때 게임을 켠 거야? 끈 거야?” | `ues-grammar-worksheet.jpg` |
+| 14 | 15 | 문법도 외우지 않고, 함께 토론하며 배웁니다 — 본문 인용구 “잠깐만, 너 이때 게임을 켠 거야? 끈 거야?” | `ues-grammar-worksheet.jpg` |
 | 15 | 11 | 서울 서남권 최초 공식 NWEA MAP TEST 센터 — 채드윅·제주 등 인가 국제학교 입학 서류용 공식 MAP 성적표 | `ues-map-test-poster.jpg` |
 
 - **번호 배지 통일 (v6)**: 모든 `details.acc-item > summary`에서 사진 썸네일을 빼고 `<span class="acc-thumb acc-thumb-num"><span class="acc-num">NN</span></span>`로 통일했습니다. 닫힘 = 크림 바탕·딥그린(`#1f3a2e`) Hahmlet 세리프 숫자·1px 얇은 테두리·금색 짧은 밑줄, 열림(`[open]`) = 딥그린 바탕·금색(`#dcb66e`) 숫자. 사진이 있는 9개 장면은 본문(`.acc-body`)의 실제 사진과 라이트박스 확대를 그대로 유지하고, 사진이 없는 6개(03·06·08·09·12·13)는 텍스트·리뷰 인용 구성만 둡니다(가짜 이미지 없음 — 원장님이 사진을 주시면 `.acc-body`에 `figure`로 넣기만 하면 됩니다).
