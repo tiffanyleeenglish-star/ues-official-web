@@ -300,3 +300,20 @@ footer p { margin: 0; }
 /* v33: Academic Literacy 인용문 */
 .copy blockquote.pull { margin: 20px 0 14px !important; }
 .copy blockquote.pull:last-child { margin-bottom: 0 !important; }
+
+/* v34 (2026-12-30): 하단 CTA 배너 원장님 #17014 원문 */
+.cta-band .cta-kicker { margin: 0 0 12px; font-size: 13.5px; font-weight: 700; letter-spacing: 0.06em; color: var(--gold-2); }
+.cta-band .cta-sub { margin: 0 0 16px; font-family: var(--serif); font-weight: 600; font-size: clamp(19px, 2.1vw, 24px); line-height: 1.5; color: var(--ivory); letter-spacing: -0.01em; max-width: 760px; }
+.cta-band .cta-body { margin-bottom: 22px; }
+.cta-band .cta-tel { margin: 0 0 8px; font-family: var(--serif); font-weight: 700; font-size: clamp(26px, 3vw, 36px); line-height: 1.25; letter-spacing: 0.01em; }
+.cta-band .cta-tel a { color: var(--gold-2); text-decoration: none; border-bottom: 2px solid rgba(220, 182, 110, 0.55); }
+.cta-band .cta-note { margin-bottom: 22px; font-size: 15px; line-height: 1.7; color: #d6cfbf; }
+.cta-band .cta-info { list-style: none; margin: 0; padding: 16px 0 0; border-top: 1px solid rgba(252, 249, 242, 0.18); display: grid; gap: 5px; }
+.cta-band .cta-info li { position: relative; padding-left: 14px; font-size: 14.5px; line-height: 1.7; color: #d6cfbf; }
+.cta-band .cta-info li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold-2); opacity: .8; }
+@media (max-width: 640px) {
+  .cta-band .cta-sub { font-size: 18px; }
+  .cta-band .cta-tel { font-size: 27px; }
+  .cta-band .cta-note { font-size: 14px; }
+  .cta-band .cta-info li { font-size: 13.5px; }
+}
