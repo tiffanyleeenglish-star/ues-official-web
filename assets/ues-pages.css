@@ -90,6 +90,7 @@ img { max-width: 100%; height: auto; display: block; }
 .copy p.lead { color: var(--ink); }
 .pull { font-family: var(--serif); font-size: 20px; line-height: 1.62; color: var(--green); margin: 24px 0 0 !important; padding-left: 20px; border-left: 2px solid var(--gold); }
 .motto { font-family: var(--serif); font-size: 19px; color: var(--terra-2); margin-top: 14px !important; letter-spacing: -0.01em; }
+.area-sign { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--green); margin-top: 14px !important; letter-spacing: 0.01em; }
 
 /* columns + figures */
 .split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 52px; align-items: center; }
@@ -145,6 +146,7 @@ img { max-width: 100%; height: auto; display: block; }
 .fact-table thead th { background: var(--green); color: var(--ivory); font-weight: 600; font-size: 13.5px; letter-spacing: 0.02em; border-top: 0; }
 .fact-table tbody th { width: 148px; color: var(--terra); font-size: 13px; font-weight: 700; letter-spacing: 0.02em; }
 .fact-table td strong { color: var(--green); }
+.fact-table.schools-table tbody th { white-space: nowrap; }
 
 /* faq */
 .faq-list { max-width: 880px; margin-top: 8px; }
@@ -246,6 +248,8 @@ footer p { margin: 0; }
   .spec > div { grid-template-columns: 82px minmax(0, 1fr); gap: 10px; }
   .fact-table th, .fact-table td { padding: 11px 12px; font-size: 14px; }
   .fact-table tbody th { width: 92px; font-size: 12.5px; }
+  .fact-table.schools-table tbody th { width: auto; padding-right: 4px; font-size: 13px; }
+  .fact-table.schools-table td { font-size: 13.5px; }
   .card-grid, .card-grid.two, .related-grid { grid-template-columns: minmax(0, 1fr); }
   .photo-row { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .faq-item h3 { font-size: 16.5px; }
