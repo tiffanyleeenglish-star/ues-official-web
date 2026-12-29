@@ -186,6 +186,10 @@ img { max-width: 100%; height: auto; display: block; }
 .btn.outline:hover { border-color: var(--green); color: var(--green); }
 .btn.ghost-light { border-color: rgba(252, 249, 242, 0.5); color: var(--ivory); }
 .btn.ghost-light:hover { border-color: var(--gold-2); color: var(--gold-2); }
+/* v30: /location/ 주소·교통 안내 바로 아래 네이버·카카오맵 길찾기 2열 버튼 */
+.direction-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.direction-row .btn { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 0 14px; font-size: 15px; white-space: nowrap; }
+@media (max-width: 640px) { .direction-row { gap: 8px; } .direction-row .btn { padding: 0 10px; font-size: 14px; } }
 
 /* related pages */
 .related-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 26px; }

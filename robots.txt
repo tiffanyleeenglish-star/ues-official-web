@@ -1,42 +1,64 @@
 # 유니버셜 잉글리시 스튜디오 (UES) 공식 홈페이지
 # 검색과 AI 인용을 위해 공개하는 사이트입니다. (2026-12-26, v2)
 # 공식 도메인: https://universalenglishstudio.com (2026-12-27 반영)
+# 2026-12-30 v30: AI 봇 2종(Google-Extended·Applebot-Extended) 추가 · 모든 블록에 /vocab-green/ 차단(복습 사이트는 검색엔진·AI 수집 제외)
 
 User-agent: *
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: Yeti
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /vocab-green/
 
 # AI 검색·답변 봇 전면 허용 (8종)
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /vocab-green/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /vocab-green/
+
+# 2026-12-30 v30 추가 — Gemini · Apple AI용
+User-agent: Google-Extended
+Allow: /
+Disallow: /vocab-green/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /vocab-green/
 
 Sitemap: https://universalenglishstudio.com/sitemap.xml
