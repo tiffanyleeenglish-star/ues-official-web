@@ -1,0 +1,41 @@
+const PAGES=[6,16,26,36,46,56,68,78,88,98,108,118,130,140,150,160,170,180];
+const SKILLS=[
+['patient','A patient child can wait. A patient at a clinic is getting care.','She is a patient at the clinic. 여기서 patient는 누구일까요?','치료받는 사람','기다릴 줄 아는 아이','a 뒤에 사람이 오고 at the clinic이 장소를 알려 줘요.','prefer / transfer','prefer는 더 좋아하다, transfer는 다른 곳으로 옮기다는 뜻이에요.','Which word means to move to another school?','transfer','prefer'],
+['route','We stopped on the route, or path, to the lake.','문장에서 or 뒤의 어떤 말이 route의 뜻을 설명하나요?','path','lake','or 다음에 같은 뜻으로 바꿔 말한 path가 나와요.','refuse / refusal','refuse는 거절하는 행동, refusal은 거절 그 자체를 가리켜요.','Her ___ surprised us.','refusal','refuse'],
+['loyal','A loyal player shows loyalty and supports the team loyally.','We admired her ___ to the team.','loyalty','loyally','her 뒤에서 칭찬한 대상이 되는 명사 loyalty를 골라요.','vary / variety','var는 다름, 변화와 관련돼요. variety는 여러 종류가 섞여 있다는 뜻이에요.','We grow a ___ of flowers.','variety','vary'],
+['restless','rest + less gives us restless. A restless child has trouble keeping still.','restless에서 -less를 떼면 어떤 단어가 남나요?','rest','restle','rest는 ‘쉬다’이고 -less는 ‘없는’이라는 뜻을 더해요.','exclaim / exclamation','exclaim은 감정을 담아 외치는 행동이고 exclamation은 그렇게 외친 말이에요.','What mark often follows a shout of surprise?','An exclamation mark','A comma'],
+['re- · pre- · in-','Reread a page. Preview a book. An incorrect answer is not right.','수업 전에 미리 훑어본다는 말은 어느 쪽인가요?','preview','reread','pre-는 ‘미리’, re-는 ‘다시’를 뜻해요. incorrect의 in-은 ‘아닌’의 의미예요.','unite / uniform','uni는 하나와 관련돼요. unite는 하나로 합치다, uniform은 같은 모양의 옷을 가리켜요.','Which word means to join together?','unite','divide'],
+['-ly · -ful · -less','A careful artist works carefully. A careless artist might spill paint.','The guide spoke ___ so everyone could hear.','clearly','clear','어떻게 말했는지 설명하는 자리에는 clearly가 알맞아요.','certain / uncertain','certain은 확신하는, uncertain은 확신하지 못하는 상태예요.','I am not sure yet. I am ___.','uncertain','certain'],
+['hear / here','I can hear the bell from here. One word is an action. The other points to a place.','Please put the book right ___.','here','hear','책을 놓을 장소를 가리킬 때는 here를 써요. hear는 소리를 듣는 행동이에요.','delicate / delicately','delicate는 깨지기 쉬운 상태를, delicately는 조심스럽게 다루는 방식을 나타내요.','She held the thin glass ___.','delicately','delicate'],
+['for example','Many materials decay. For example, a fallen apple slowly rots.','decay의 뜻을 짐작하게 하는 말은 무엇인가요?','slowly rots','fallen apple','썩고 있는 구체적인 변화가 decay의 뜻을 설명해요.','disturb / disturbance','disturb는 방해하다, disturbance는 방해가 된 소동이나 소음을 가리켜요.','The noise caused a ___.','disturbance','disturb'],
+['part and whole','A page is part of a book. A wheel is part of a bicycle.','Page is to book as petal is to ___.','flower','garden','꽃잎이 직접 모여 꽃을 이루는 관계가 책과 페이지의 관계와 같아요.','flex / flexible','flex는 구부리다, flexible은 쉽게 구부러지는 상태예요.','A ruler that bends easily is ___.','flexible','stiff'],
+['un- · de- · over-','Untie a knot, defrost frozen food, and avoid overcooking it.','어떤 말이 필요 이상으로 많이 익힌다는 뜻인가요?','overcook','defrost','over-는 ‘지나치게’, defrost의 de-는 얼어 있는 상태를 제거하는 뜻이에요.','fortune / fortunate','fortune은 운을 나타내는 명사이고 fortunate는 운이 좋은 사람이나 상황을 설명해요.','We were ___ to have good weather.','fortunate','fortune'],
+['-ness · -er · -or','Kindness names a quality. A teacher teaches. An actor acts.','Which word names a quality rather than a person?','kindness','visitor','kind에 -ness를 붙이면 친절함이라는 성질을 가리켜요.','glory / glorious','glory는 영광, glorious는 영광스럽거나 눈부시게 아름다운 모습을 뜻해요.','We saw a ___ sunset.','glorious','glory'],
+['tear / tear','A tear rolled down her cheek. Be careful not to tear the map.','Please do not tear this page. 어떤 뜻으로 쓰였나요?','찢다','눈물','do not 뒤에는 동작이 와요. 같은 철자여도 여기서는 찢는 행동을 뜻해요.','audible / audience','aud는 듣는 것과 관련돼요. audible은 들리는, audience는 공연을 듣거나 보는 사람들이에요.','Who listened to the speech?','The audience','The speaker'],
+['ice + rink','An ice rink is a place to skate. A snowball is a ball made of snow.','Which word means a board for riding on snow?','snowboard','snowball','앞 단어가 뒤 단어의 용도나 재료를 알려 줘요. board는 판이에요.','clarify / clarity','clar는 분명함과 관련돼요. clarify는 명확하게 하다, clarity는 명확함이에요.','Could you ___ the rule?','clarify','clarity'],
+['lead / lead','I will lead the team. The heavy metal is lead. The spelling stays the same but the sound changes.','I will lead the way. 어떤 뜻으로 쓰였나요?','앞장서서 이끌다','금속인 납','will 다음에 행동이 이어져요. 동사 lead와 금속을 뜻하는 명사 lead는 소리도 달라요.','predict / prediction','pre는 미리, dict는 말하는 것과 관련돼요. predict는 일어날 일을 미리 말하는 거예요.','Which word is a statement about the future?','prediction','memory'],
+['tool and use','A brush is used to paint. A key is used to unlock a door.','Brush is to paint as scissors are to ___.','cut','paper','앞은 도구, 뒤는 그 도구로 하는 동작이에요. paper는 자르는 대상이에요.','form / formation','form은 모양을 이루다, formation은 형성 과정이나 형성된 모습을 가리켜요.','Which phrase describes how a reef develops?','reef formation','reef removal'],
+['dis- · mis- · im-','Disagree means to have a different opinion. Misread means to read incorrectly. Impossible means not possible.','I read the time wrong. I ___ it.','misread','disagree','mis-는 잘못했다는 뜻을 더해요. disagree는 의견이 다를 때 사용해요.','imply / implication','imply는 직접 말하지 않고 뜻을 전하는 동작이고 implication은 그 안에 담긴 뜻이에요.','What did her smile ___?','imply','implication'],
+['-ion · -ment · -able','Inspect becomes inspection. Enjoy becomes enjoyment. A readable book is easy to read.','Which word names the act of checking something closely?','inspection','inspect','the act of가 가리키는 행동의 이름은 inspection이에요.','suspend / suspension','suspend는 잠시 중단하다, suspension은 일시 중단이라는 상태나 조치예요.','The storm led to the ___ of the game.','suspension','suspend'],
+['loc · aud','Location names a place. Audible means that something can be heard.','Which word is about finding a place?','locate','audible','loc는 장소를 나타내요. audible은 소리가 들린다는 뜻이에요.','locate / relocate','relocate는 장소를 옮기다는 뜻이에요. 접두사 re-가 붙으면서 이전과 다른 곳에 자리 잡는 의미를 더해요.','The shop moved across town. It had to ___.','relocate','listen']
+];
+const ENRICH=[
+['hard · firm','A firm pillow supports your head. A hard pillow might feel uncomfortable.','firm은 받쳐 줄 만큼 탄탄하다는 뜻이고 hard는 딱딱해서 불편하다는 뜻으로도 쓰여요.'],
+['pause · stop','We paused the film to answer the door.','pause에는 잠시 멈추고 다시 이어 간다는 느낌이 담겨요.'],
+['walk · wander','We wandered from one shop to the next without a plan.','wander는 목적지를 정하지 않고 이리저리 거니는 모습을 그려요.'],
+['break · shatter','The glass shattered into a hundred pieces.','shatter는 여러 조각으로 산산이 부서질 때 써요.'],
+['look · glance','She glanced at her watch and kept running.','glance는 아주 짧게 보는 동작이에요.'],
+['see · observe','We observed the moon every night and drew its shape.','observe는 변화를 알아내기 위해 주의를 기울여 보는 말이에요.'],
+['copy · imitate','The actor imitated the way his teacher walked.','imitate는 특히 소리나 움직임을 따라 할 때 잘 어울려요.'],
+['old · ancient','An old pencil lay beside an ancient coin.','ancient에는 먼 옛날의 역사와 이어지는 느낌이 있어요.'],
+['shy · bashful','She gave a bashful smile when we praised her.','bashful은 칭찬을 받거나 주목을 받아 수줍어하는 모습을 담을 수 있어요.'],
+['anger · fury','His voice shook with fury.','fury는 매우 격렬한 분노예요.'],
+['nice · magnificent','From the mountaintop, the view was magnificent.','웅장한 경치에 감탄하는 정도를 magnificent가 더 강하게 전해요.'],
+['slide · glide','The skater glided over the ice without a sound.','glide는 부드럽게 힘들이지 않고 움직이는 느낌이에요.'],
+['want · yearn','After a year away, I yearned to see home again.','yearn은 간절하고 오래가는 바람을 전해요.'],
+['tired · exhausted','After the long climb, we were exhausted.','exhausted는 기운이 거의 남지 않은 상태예요.'],
+['enough · abundant','We had enough food for lunch, but the fruit was so abundant that we shared it.','enough는 필요량을 채운 정도, abundant는 넉넉하고 풍부한 정도예요.'],
+['say · imply','She looked at the clock to imply that it was time to go.','imply는 직접 말하지 않고 의미를 짐작하게 해요.'],
+['quiet · tranquil','The quiet lake felt tranquil at dawn.','tranquil은 소리가 적을 뿐 아니라 마음이 편안해지는 분위기도 전해요.'],
+['shine · glisten','Wet leaves glistened after the shower.','glisten은 젖거나 매끄러운 표면에 빛이 반사되어 반짝이는 모습과 잘 어울려요.']
+];
