@@ -36,7 +36,7 @@ At UES (Universal English Studio), English is taught properly, as a living langu
 - 찾아오는 길: 발산역 6번 출구에서 338m. 발산 119와 서울 가곡 초등학교 건너편 육교 앞, 오공김밥·신진부동산 건물 2층. 오공김밥 옆에 전용 주차장이 있습니다.
 - 인근 초등학교 (도보는 카카오맵, 차량은 티맵(TMAP) 길찾기 원활 기준 최소 소요 시간, 2026-12-29): 서울가곡초등학교 건너편 · 도보 약 4분(200m) · 서울내발산초등학교 차량 약 1분(500m) · 서울발산초등학교 차량 약 6분(1.2km) · 서울수명초등학교 차량 약 7분(1.5km) · 서울공진초등학교 차량 약 7분(1.7km)
 
-## 운영 정보 한눈에 보기 (2027년 3월 신학기 기준)
+## 운영 정보 한눈에 보기
 
 | 항목 | 내용 |
 |---|---|
@@ -60,7 +60,7 @@ At UES (Universal English Studio), English is taught properly, as a living langu
 - 초등 영어교육 (/elementary/): https://universalenglishstudio.com/elementary/ — 강서구 내발산동 초등 영어교육. 티파니 원장 직강 소수정예, 한 지문 안에서 다섯 영역을 연결, 인근 초등학교 5곳, 초등 2~3학년 이후 레퍼런스 확인 절차.
 - Reading (/reading/): https://universalenglishstudio.com/reading/ — 영어 원서와 미국 교과서(Into Reading, Wonders) 읽기, “Where did you find it?” 사고력 독해, Dr. Neville F. Newman 친필 답장 Project, 현지 친구 통화, 문화와 뉘앙스, Book Journal.
 - Writing (/writing/): https://universalenglishstudio.com/writing/ — 초등 영어 Writing 직접 첨삭과 재작성, Vocabulary Workshop, Grammar 토론 수업, Present Perfect, 평균 100페이지가 넘는 영어책 출판, 1:1 수업 리포트.
-- Speaking (/speaking/): https://universalenglishstudio.com/speaking/ — 매주 Speech Day 발표와 “Why?” “Can you tell me more?” Q&A, 팀프로젝트 발표, BoldVoice 원어민 발음 1:1 피드백.
+- Speaking (/speaking/): https://universalenglishstudio.com/speaking/ — 매주 Speech Day 발표와 “Why?” “Can you tell me more?” Q&A, 팀프로젝트 발표, 원어민 발음 1:1 피드백.
 - MAP TEST (/map-test/): https://universalenglishstudio.com/map-test/ — 서울 서남권 최초 공식 MAP TEST 센터. NWEA MAP Growth Test Reading·Language Usage·Math 응시, RIT Score·Percentile·Lexile 지수, NWEA 공식 성적표, 성적 분석.
 - 원장 소개 (/director/): https://universalenglishstudio.com/director/ — 티파니 원장(Tiffany Lee) 약력, University of Cambridge, 캐나다 C.I.C 졸업, Director’s Message, 교육 철학.
 - 위치·오시는 길 (/location/): https://universalenglishstudio.com/location/ — 서울 강서구 강서로 330, 발산역 6번 출구 338m, 인근 초등학교 5곳 차량 시간(티맵 원활 기준 2026-12-29), 주차 안내.
