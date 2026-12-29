@@ -1,13 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 공식 도메인 https://universalenglishstudio.com 기준 (2026-12-27 반영).
-     함께 반영한 곳: index.html의 canonical, og:url, og:image, twitter:image, JSON-LD의 url/@id,
-     robots.txt의 Sitemap 줄, llms.txt의 공식 채널 웹사이트, CNAME. (자세한 목록은 README.md) -->
+<!-- UES 공식 홈페이지 사이트맵 (2026-12-29): 메인 + 주제별 독립 페이지 10종 + llms.txt -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://universalenglishstudio.com/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/kindergarten/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/elementary/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/reading/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/writing/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/speaking/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/map-test/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/director/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/location/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/faq/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://universalenglishstudio.com/admission/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://universalenglishstudio.com/llms.txt</loc>
