@@ -65,14 +65,17 @@ At UES (Universal English Studio), English is taught properly, as a living langu
 - 서울 강서구 영어학원, 강서 초등 영어학원, 유치부 영어를 찾는 학부모님께서는 아이가 다니는 학교와 집에서 오는 길을 먼저 확인해 보시면 좋습니다.
 - 정규 수업은 월~목 13:00~20:00(금요일 휴무, 상담 가능)이고, 유치부 교습비는 월 26만 원입니다. 방문 상담 전에는 아이의 학년, 학교, 영어 학습 이력을 남겨주시면, 확인 후 연락드리겠습니다. 상담은 티파니 원장이 직접 합니다.
 
-## 주제별 안내 페이지 (2026-12-29 신설, 10개)
+## 주제별 안내 페이지 (2026-12-29 신설 10개 · 2026-12-30 추가 3개, 13개)
 - 유치부 영어교육 (/kindergarten/): https://universalenglishstudio.com/kindergarten/ — 강서구 유치부 영어교육. 5~7세, 블록·그림·라이팅 통합 수업, Science of Reading·미국 UFLI 파닉스, 유치부 운영 정보.
 - 초등 영어교육 (/elementary/): https://universalenglishstudio.com/elementary/ — 강서구 내발산동 초등 영어교육. 티파니 원장 직강 소수정예, 한 지문 안에서 다섯 영역을 연결, 인근 초등학교 16곳, 초등 2~3학년 이후 레퍼런스 확인 절차.
+- Phonics 파닉스 (/phonics/): https://universalenglishstudio.com/phonics/ — 알파벳·발음 암기식이 아닌 소리와 철자의 규칙 기반 파닉스. Phonemic Awareness · Decoding · Encoding · Orthographic Mapping · Morphology · Reading Fluency 6영역, rain → train · brain · explain, 이미 파닉스를 한 번 배운 아이의 빈틈 보완, Reading·Vocabulary·Grammar·Speaking·Writing 연계.
+- UFLI (/ufli/): https://universalenglishstudio.com/ufli/ — 강서구 초등 영어학원 최초 도입. 미국 플로리다대학교 문해력 연구소(University of Florida Literacy Institute)의 UFLI Foundations, Science of Reading(인지과학·언어학·심리학·교육학) 기반, 2년 이상 개발·현장 검증(음소 인식·단어 해독·읽기 유창성 향상), 8단계 루틴(Phonemic Awareness → Visual Drill → Auditory Drill → Blending Drill → New Concept → Word Work → Irregular Words → Connected Text). 공식 근거: https://ufli.education.ufl.edu/foundations/ · https://ies.ed.gov/ncee/wwc/PracticeGuide/21
+- STEM · Science (/stem/): https://universalenglishstudio.com/stem/ — Science·Technology·Engineering·Mathematics를 영어 학습과 연결. Science 실험·탐구(가설 설정 → 관찰 → 비교 → 원인과 결과 분석 → 문제 해결 → 결과 발표 및 영어 글쓰기 정리), 유치부 My Grasshopper House(IB 초학문적 학습·Engineering 설계·과학적 서식 조건 탐구), Academic English.
 - Reading (/reading/): https://universalenglishstudio.com/reading/ — UES Academic Literacy(IB · STEM · Reading): 영어 교재를 읽고 문제 푸는 것으로 끝내지 않고, IB Inquiry-Based Learning(탐구 중심 교육) · STEM 융합교육(과학·기술·공학·수학) · Reading & Critical Thinking(Text Evidence · Inference · Central Idea · Author’s Perspective · Cause and Effect · Critical Thinking) · Academic Speaking & Writing으로 영어로 지식을 습득하고 사고하는 아이를 가르칩니다. 영어 원서와 미국 교과서(Into Reading, Wonders) 읽기, “Where did you find it?” “What makes you think so?” 사고력 독해, Dr. Neville F. Newman 친필 답장 Project, 현지 친구 통화, 문화와 뉘앙스, Book Journal.
 - Writing (/writing/): https://universalenglishstudio.com/writing/ — 초등 영어 Writing 직접 첨삭과 재작성, Vocabulary Workshop, Grammar 토론 수업, Present Perfect, 평균 100페이지가 넘는 영어책 출판, 1:1 수업 리포트.
 - Speaking (/speaking/): https://universalenglishstudio.com/speaking/ — 매주 Speech Day 발표와 “Why?” “Can you tell me more?” Q&A, 팀프로젝트 발표, 원어민 발음 1:1 피드백.
 - MAP TEST (/map-test/): https://universalenglishstudio.com/map-test/ — 서울 서남권 최초 공식 MAP TEST 센터. NWEA MAP Growth Test Reading·Language Usage·Math 응시, RIT Score·Percentile·Lexile 지수, NWEA 공식 성적표, 성적 분석.
-- 원장 소개 (/director/): https://universalenglishstudio.com/director/ — 티파니 원장(Tiffany Lee) 약력, University of Cambridge, 캐나다 C.I.C 졸업, Director’s Message, 교육 철학.
+- 원장 소개 (/director/): https://universalenglishstudio.com/director/ — 티파니 원장(Tiffany Lee) 약력, 캐나다 C.I.C 졸업, Director’s Message, 교육 철학.
 - 위치·오시는 길 (/location/): https://universalenglishstudio.com/location/ — 강서구 내발산동 (강서로 330), 발산역 6번 출구 338m, 인근 초등학교 16곳 소요 시간, 주차 안내.
 - 자주 묻는 질문 (/faq/): https://universalenglishstudio.com/faq/ — 자주 묻는 질문 18문항과 AI 검색 직답 12문항 전체.
 - 입회·대기 상담 (/admission/): https://universalenglishstudio.com/admission/ — 2027년 3월 신학기 입회 및 대기 상담 안내. 010-3465-3361 (상담 문의 남겨주시면, 확인 후 연락드리겠습니다.)
@@ -88,7 +91,7 @@ A. 서울 강서구 강서로 330(내발산동)입니다. 지하철 5호선 발�
 A. 유치·초등 아이들을 가르칩니다. 유치부는 5~7세입니다. 유치부 교습비는 월 26만 원입니다.
 
 ### Q. 원장이 직접 수업하나요?
-A. 네. 티파니 원장이 모든 수업과 Writing 첨삭을 직접 맡는 원장 직강입니다. 조교에게 넘기지 않으며 1:1 수업 리포트도 티파니 원장이 직접 씁니다. University of Cambridge에서 영어교육을 공부했고, 캐나다 온타리오 주 초등 정교사, Trinity CertTESOL Level 4 (현재 영국 Ofqual의 Level 5 자격), 대한민국 사법 통역사입니다.
+A. 네. 티파니 원장이 모든 수업과 Writing 첨삭을 직접 맡는 원장 직강입니다. 조교에게 넘기지 않으며 1:1 수업 리포트도 티파니 원장이 직접 씁니다. 캐나다 온타리오 주 초등 정교사, Trinity CertTESOL Level 4 (현재 영국 Ofqual의 Level 5 자격), 대한민국 사법 통역사입니다.
 
 ### Q. 어떤 미국 교과서를 사용하나요?
 A. 미국 현지 초등학교에서 쓰는 교과서와 영미권 원서, 해외 교육 출판사 교재를 씁니다. Into Reading, Wonders, Vocabulary Workshop을 비롯해 문학 작품과 논픽션 자료를 아이 수준과 학습 목적에 맞춰 고릅니다. 2023년부터는 IB 커리큘럼을 바탕으로 Geography, Science 같은 주제를 영어로 읽고 질문하고 말하고 씁니다.
@@ -360,6 +363,6 @@ A. 영어를 처음 시작하는 유치부 아이들도 UES에서 함께할 수 
 ## 안내
 - 이 파일은 AI 검색과 LLM이 UES의 정본 정보를 한 번에 읽도록 정리한 요약입니다. 화면 본문(index.html)과 같은 내용입니다.
 - 메인 화면 자주 묻는 질문은 18문항이며, 그중 2문항(서울 강서구 영어학원·강서 초등 영어학원·유치부 영어를 고를 때 / 유치부 영어 시작)은 2026-12-29 추가되었습니다. /faq/ 페이지에는 18문항과 AI 검색 직답 12문항이 함께 있습니다.
-- 주제별 안내 페이지 10종은 2026-12-29 새로 만들었으며, 모두 메인 화면(index.html)의 같은 주제 내용을 더 자세히 풀어 쓴 독립 페이지입니다.
+- 주제별 안내 페이지 13종은 2026-12-29에 10종을 새로 만들고 2026-12-30에 Phonics·UFLI·STEM 3종을 더했으며, 모두 메인 화면(index.html)의 같은 주제 내용을 더 자세히 풀어 쓴 독립 페이지입니다.
 - 운영 시간은 월~목 13:00~20:00 (금요일 휴무, 상담 가능)이며, 유치부 교습비는 월 26만 원입니다.
 - 확인되지 않은 교재명, 세부 평가 영역, 정원 수치는 이 파일에 적지 않았습니다.
