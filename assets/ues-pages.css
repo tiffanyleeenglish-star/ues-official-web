@@ -113,6 +113,7 @@ img { max-width: 100%; height: auto; display: block; }
 .card { background: var(--ivory); border: 1px solid var(--line); border-radius: 18px; padding: 22px 22px 20px; }
 .card h3 { margin: 0 0 8px; font-size: 20px; }
 .card p { font-size: 15.5px; color: var(--ink-2); margin: 0; }
+.card p + p { margin-top: 8px; }
 .card .num { display: block; font-family: var(--serif); font-size: 14px; color: var(--gold); letter-spacing: 0.08em; margin-bottom: 6px; }
 
 /* lists */
