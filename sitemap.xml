@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- UES 공식 홈페이지 사이트맵 (2026-12-30): 메인 + 주제별 독립 페이지 13종 + llms.txt -->
+<!-- UES 공식 홈페이지 사이트맵 (2026-12-30): 메인 + 주제별 독립 페이지 13종 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://universalenglishstudio.com/</loc>
@@ -84,11 +84,5 @@
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://universalenglishstudio.com/llms.txt</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>
 </urlset>
